@@ -1,6 +1,6 @@
 [package]
 name = "rayslash-module-currency"
-version = "1.0.7"
+version = "1.0.8"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/rslauncher/rayslash-module-currency"
@@ -9,6 +9,8 @@ repository = "https://github.com/rslauncher/rayslash-module-currency"
 crate-type = ["cdylib"]
 
 [dependencies]
+fend-core = "1.5.8"
+regex-lite = "0.1"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 wit-bindgen-rt = { version = "0.44.0", features = ["bitflags"] }
